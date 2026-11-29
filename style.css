@@ -90,5 +90,29 @@ nav ul li a {
     line-height: 1.6;
 }
 
+/* About Us Page */
+
+.about-page {
+    background-color: #FFFFFF;
+    padding: 50px;
+    margin: 30px;
+    border-radius: 8px;
+}
+
+.about-page h1 {
+    font-size: 32px;
+}
+
+.about-page h2 {
+    color: #583A24;
+    margin-top: 35px;
+}
+
+.about-page p {
+    text-align: left;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 20px auto;
+}
 
 
