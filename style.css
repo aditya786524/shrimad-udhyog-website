@@ -130,5 +130,11 @@ nav ul li a {
     margin: auto;
     line-height: 1.6;
 }
-
+footer {
+    background-color: #4b3621;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
 
