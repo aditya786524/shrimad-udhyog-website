@@ -218,3 +218,7 @@ nav ul li a {
     border-radius: 5px;
     display: inline-block;
 }
+nav ul li a:hover {
+    color: #A36B3C;
+    text-decoration: underline;
+}
