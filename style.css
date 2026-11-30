@@ -192,3 +192,29 @@ nav ul li a {
     color: #75583D;
     line-height: 1.6;
 }
+.hero {
+    background-color: #E9D8B8;
+    padding: 100px 30px;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #583A24;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #75583D;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #583A24;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
