@@ -230,3 +230,7 @@ nav ul li a:hover {
     transform: translateY(-5px);
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
+.about-page {
+    max-width: 900px;
+    margin: 30px auto;
+}
