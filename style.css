@@ -234,3 +234,47 @@ nav ul li a:hover {
     max-width: 900px;
     margin: 30px auto;
 }
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 0;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .products,
+    .why-choose,
+    .contact-section {
+        padding: 30px 15px;
+    }
+
+    .product-card,
+    .feature-card {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .about-page {
+        margin: 15px;
+        padding: 25px;
+    }
+
+}
+
