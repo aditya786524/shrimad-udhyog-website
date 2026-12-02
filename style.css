@@ -278,3 +278,38 @@ nav ul li a:hover {
 
 }
 
+/* Contact Form */
+
+#contactForm {
+    max-width: 400px;
+    margin: 30px auto;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #583A24;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+#contactForm textarea {
+    height: 100px;
+}
+
+#contactForm button {
+    background-color: #583A24;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contactForm button:hover {
+    background-color: #A36B3C;
+}
+
+
