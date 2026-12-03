@@ -355,3 +355,12 @@ body {
 footer {
     margin-top: 0;
 }
+nav ul li a {
+    padding: 5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #A36B3C;
+    text-decoration: underline;
+}
