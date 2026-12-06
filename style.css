@@ -235,7 +235,6 @@ nav ul li a:hover {
     margin: 30px auto;
 }
 
-/* Mobile Responsive Design */
 
 @media (max-width: 600px) {
 
@@ -278,7 +277,6 @@ nav ul li a:hover {
 
 }
 
-/* Contact Form */
 
 #contactForm {
     max-width: 400px;
